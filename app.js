@@ -37,6 +37,8 @@ app.get('/', async(req,res)=>{
 app.use('/user', userRoute);
 app.use('/blog', blogRoute);
 
+console.log("for testing")
+
 
 
 app.listen(PORT , () => console.log(`server is running on http://localhost:${PORT}`));
